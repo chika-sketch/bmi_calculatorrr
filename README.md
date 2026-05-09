@@ -7,6 +7,6 @@ Aplikasi Flutter untuk menghitung BMI dengan fitur:
 - Penyimpanan input terakhir dengan SharedPreferences.
 
 ## Screenshot
-!![Home](screenshots/bmi-home.png)
-![Result](screenshots/bmi-result.png)
+!![Home](screenshots/bmi_home.png)
+![Result](screenshots/bmi_result.png)
 
