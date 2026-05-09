@@ -1,17 +1,12 @@
-# bmi_calculatorrr
+# BMI Calculator
 
-A new Flutter project.
+Aplikasi Flutter untuk menghitung BMI dengan fitur:
+- Input tinggi dan berat badan.
+- Navigasi ke halaman hasil.
+- Data kategori BMI dari JSON/API.
+- Penyimpanan input terakhir dengan SharedPreferences.
 
-## Getting Started
+## Screenshot
+!![Home](screenshots/bmi-home.png)
+![Result](screenshots/bmi-result.png)
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
